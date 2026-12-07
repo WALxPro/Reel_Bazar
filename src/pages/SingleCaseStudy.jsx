@@ -2,6 +2,7 @@ import React, { useRef, useState, useEffect } from "react";
 import { useParams } from "react-router-dom";
 import { VolumeX, Volume2 } from "lucide-react";
 import { projects } from "../data/projects";
+import PageMetadata from "../components/PageMetadata";
 
 const SingleCaseStudy = () => {
   const { slug } = useParams();
@@ -46,6 +47,8 @@ const SingleCaseStudy = () => {
   }
 
   return (
+    <>
+    <PageMetadata title={`${project.title} | The Reel Bazar Portfolio`} description={project.description || `View ${project.title}, a selected creative project by The Reel Bazar.`} />
     <section className="w-full bg-[var(--bg)] px-5 pb-[100px] pt-[120px] sm:px-8 md:px-12 md:pt-[150px] lg:px-20">
       <div className="mx-auto w-full max-w-6xl">
         {/* TOP CONTENT */}
@@ -146,6 +149,7 @@ const SingleCaseStudy = () => {
         </div>
       </div>
     </section>
+    </>
   );
 };
 
