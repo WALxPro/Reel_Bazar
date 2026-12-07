@@ -180,7 +180,7 @@ h3 em {
 .rb-eyebrow::before {
   content: "◆ ";
 }
-.rb-section h2,
+.rb-section > .rb-wrap > h2,
 .rb-page-hero h1 {
   max-width: 15em;
   margin: 0;
@@ -3312,4 +3312,44 @@ h3 em {
 }
 .rb-homework{
   margin-bottom: 20px !important;
+}
+
+/* Prevent global display-heading styles from breaking compact content headings. */
+.rb-service-overview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(22px, 3vw, 44px);
+}
+.rb-service-overview-grid > article {
+  min-width: 0;
+}
+.rb-service-overview-title {
+  max-width: 100%;
+  margin: 0 0 12px;
+  font-size: clamp(27px, 2.4vw, 36px);
+  line-height: 1.08;
+  overflow-wrap: anywhere;
+}
+.rb-service-overview-grid p {
+  max-width: 38em;
+  line-height: 1.55;
+}
+.rb-service-overview-grid a {
+  display: inline-block;
+  margin-top: 8px;
+  color: var(--sun);
+  font-weight: 700;
+  text-decoration: none;
+}
+.rb-service-overview-grid a:hover {
+  text-decoration: underline;
+}
+@media (max-width: 900px) {
+  .rb-service-overview-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+  .rb-service-overview-title {
+    font-size: clamp(25px, 5vw, 32px);
+  }
 }
