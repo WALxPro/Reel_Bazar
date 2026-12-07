@@ -124,7 +124,7 @@ export default function ServiceLanding() {
           "@graph": [
             {
               "@type": "Service",
-              "name": page.title.replace(/\\.$/, ""),
+              "name": page.title,
               "serviceType": page.eyebrow,
               "description": page.metaDescription,
               "url": `https://www.thereelbazar.com/services/${slug}`,
@@ -144,7 +144,7 @@ export default function ServiceLanding() {
               "itemListElement": [
                 { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.thereelbazar.com/" },
                 { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.thereelbazar.com/services" },
-                { "@type": "ListItem", "position": 3, "name": page.title.replace(/\\.$/, ""), "item": `https://www.thereelbazar.com/services/${slug}` }
+                { "@type": "ListItem", "position": 3, "name": page.title, "item": `https://www.thereelbazar.com/services/${slug}` }
               ]
             }
           ]
