@@ -2,7 +2,7 @@ import { Link, NavLink } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 
-const links = [{ name: "Home", path: "/" }, { name: "Services", path: "/services" }, { name: "Portfolio", path: "/case-study" }, { name: "About", path: "/about-us" },{ name: "FAQ", path: "/faq" }, { name: "Contact", path: "/contact" }, ];
+const links = [{ name: "Home", path: "/" }, { name: "Services", path: "/services" }, { name: "Portfolio", path: "/case-study" }, { name: "Insights", path: "/blog" }, { name: "About", path: "/about-us" }, { name: "FAQ", path: "/faq" }, { name: "Contact", path: "/contact" }];
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
