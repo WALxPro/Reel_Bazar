@@ -5,6 +5,7 @@ import { FaInstagram, FaWhatsapp, FaYoutube } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 import { useSearchParams } from "react-router-dom";
 import PageHero from "../components/PageHero";
+import PageMetadata from "../components/PageMetadata";
 
 const CONTACT_EMAIL = "contact@thereelbazar.com";
 const CONTACT_EMAIL_URL = `mailto:${CONTACT_EMAIL}`;
@@ -189,7 +190,7 @@ const Contact = () => {
   };
 
   return (
-    <><PageHero eyebrow="Start a conversation" title="Let’s build" accent="something noticed." description="Tell us what you are making and we’ll shape the right creative plan." /><section className="rb-contact-section w-full bg-black px-5 py-24 sm:px-8 md:py-32">
+    <><PageMetadata title="Contact The Reel Bazar | Get a Video Editing Quote" description="Contact The Reel Bazar to discuss video editing, social media management or website development. Tell us about your project and request a tailored quote." /><PageHero eyebrow="Start a conversation" title="Let’s build" accent="something noticed." description="Tell us what you are making and we’ll shape the right creative plan." /><section className="rb-contact-section w-full bg-black px-5 py-24 sm:px-8 md:py-32">
       <div className="rb-contact-layout mx-auto grid px-3 w-full max-w-6xl grid-cols-1 gap-10 lg:grid-cols-[0.85fr_1.4fr]">
         {/* LEFT */}
         <div className="rb-contact-info flex flex-col gap-8">
