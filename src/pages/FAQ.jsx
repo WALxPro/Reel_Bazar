@@ -2,6 +2,7 @@ import React, { useState } from "react";
 import { Plus, X } from "lucide-react";
 import Button from "../components/Button";
 import PageHero from "../components/PageHero";
+import PageMetadata from "../components/PageMetadata";
 
 const faqs = [
   {
@@ -57,6 +58,7 @@ const FAQ = () => {
 
   return (
     <>
+      <PageMetadata title="Video Editing & Creative Services FAQs | The Reel Bazar" description="Find answers about The Reel Bazar services, video editing turnaround times, revisions, file delivery, formats and project pricing." />
       <PageHero
         eyebrow="Good to know"
         title="Questions,"
