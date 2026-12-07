@@ -5,7 +5,7 @@ import PageMetadata from '../components/PageMetadata'
 const CaseStudy = () => {
   return (
     <>
-    <PageMetadata title="Portfolio | Video Editing, Social Media Management & Website Development | TheReelBazar" description="Explore TheReelBazar projects in video editing, social media management and website development." />
+    <PageMetadata title="Video Editing Portfolio | The Reel Bazar" description="Explore video editing projects by The Reel Bazar, including Reels, YouTube videos, talking-head edits and animated explainers." />
     <PageHero eyebrow="Selected work" title="Work that" accent="holds attention." description="Websites, social media campaigns and video edits made for real audiences." video="/case.mp4" />
     <Work/>
     </>
