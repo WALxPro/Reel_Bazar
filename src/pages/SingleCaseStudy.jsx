@@ -48,7 +48,10 @@ const SingleCaseStudy = () => {
 
   return (
     <>
-    <PageMetadata title={`${project.title} | The Reel Bazar Portfolio`} description={project.description || `View ${project.title}, a selected creative project by The Reel Bazar.`} />
+    <PageMetadata
+      title={`${project.title} – ${project.category || project.type} | Reel Bazar`}
+      description={`See the ${project.category || project.type} video edit for ${project.title}, created by The Reel Bazar with tailored pacing, visuals and a polished finish.`}
+    />
     <section className="w-full bg-[var(--bg)] px-5 pb-[100px] pt-[120px] sm:px-8 md:px-12 md:pt-[150px] lg:px-20">
       <div className="mx-auto w-full max-w-6xl">
         {/* TOP CONTENT */}

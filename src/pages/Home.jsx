@@ -13,7 +13,7 @@ import WhyUs from '../components/WhyUs'
 const Home = () => {
   return (
     <>
-    <PageMetadata title="TheReelBazar | Video Editing, Social Media Management & Website Development" description="TheReelBazar is a creative studio for video editing, social media management and website development." />
+    <PageMetadata title="Video Editing & Creative Services | The Reel Bazar" description="Professional video editing, social media management and website design for creators and brands. Explore The Reel Bazar services and portfolio." />
     <Hero/>
     <Reels/>
     <HomeWork/>

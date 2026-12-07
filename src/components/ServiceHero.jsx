@@ -33,9 +33,9 @@ const TrustedBy = () => {
         />
 
         <div className="relative z-10 flex flex-col items-center">
-          <h2 className="text-[26px] font-medium leading-tight tracking-[-0.04em] text-white sm:text-[32px] md:text-[40px]">
+          <h1 className="text-[26px] font-medium leading-tight tracking-[-0.04em] text-white sm:text-[32px] md:text-[40px]">
             Editing For Every Format You Publish
-          </h2>
+          </h1>
 
           <p className="mt-3 max-w-[500px] text-sm leading-snug text-white/70 md:text-lg">
             Whether it's one Reel or twenty videos a month, we build the edit

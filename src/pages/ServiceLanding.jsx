@@ -8,7 +8,7 @@ const servicePages = {
     title: "Video editing",
     accent: "services.",
     description: "Professional video editing for creators, brands and businesses that want polished content without managing the post-production themselves.",
-    metaTitle: "Video Editing Services for Creators & Brands | The Reel Bazar",
+    metaTitle: "Video Editing Services | The Reel Bazar",
     metaDescription: "Get professional video editing for Instagram Reels, TikTok, YouTube Shorts and long-form videos. Explore editing services from The Reel Bazar.",
     intro: "From a single social video to a regular publishing schedule, The Reel Bazar edits footage into clear, well-paced content that fits your voice and brand. We work with your footage, references and goals to shape each edit around the platform and audience.",
     sections: [

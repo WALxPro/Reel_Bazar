@@ -6,6 +6,7 @@ const links = [
   { label: "Home", to: "/" },
   { label: "Services & pricing", to: "/services" },
   { label: "Portfolio", to: "/case-study" },
+  { label: "Trust & quality", to: "/trust" },
   { label: "About", to: "/about-us" },
   { label: "FAQ", to: "/faq" },
   { label: "Contact", to: "/contact" },

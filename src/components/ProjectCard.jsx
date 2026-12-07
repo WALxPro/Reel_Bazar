@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { Link } from "react-router-dom";
 import { Volume2, VolumeX } from "lucide-react";
 import ProjectModal from "./ProjectModal";
 
@@ -170,6 +171,11 @@ export default function ProjectCard({ project }) {
           </span>
           <h3>{project.brand}</h3>
           <p>{project.label}</p>
+          {project.slug && (
+            <Link className="rb-project-detail-link" to={`/case-study/${project.slug}`} aria-label={`Read the ${project.brand} case study`}>
+              View case study ↗
+            </Link>
+          )}
         </div>
 
         <button
