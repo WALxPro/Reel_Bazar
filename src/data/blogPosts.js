@@ -186,6 +186,76 @@ const blogPosts = [
     ],
     conclusion: "A clear plan makes website decisions easier and helps prevent important content from being left until the end. If you are preparing a new site or improving an existing one, explore our website design and development services to see how we approach the process.",
     serviceLink: { label: "Explore website design & development", to: "/services/website-design-development" }
+  },
+
+  {
+    slug: "what-social-media-management-includes",
+    category: "Social media",
+    title: "What Should a Small Business Expect from Social Media Management?",
+    excerpt: "A clear breakdown of social media planning, content creation, scheduling, community support and reporting—and what to agree before hiring an agency.",
+    metaTitle: "What Social Media Management Includes | The Reel Bazar",
+    metaDescription: "Understand what social media management can include for a small business, from content calendars and creative production to scheduling, engagement and reporting.",
+    readTime: "6 min read",
+    intro: "Social media management can mean different things from one provider to another. One package may cover strategy and scheduling, while another includes creative production, community support and paid campaign management. Before choosing a service, understand the work behind the monthly deliverables and agree on what your business actually needs.",
+    sections: [
+      {
+        heading: "1. A practical plan built around your business",
+        paragraphs: [
+          "A useful social media plan starts with your business goals, audience, services and available content. The aim is to decide what the channels should communicate and which types of posts are realistic to produce consistently.",
+          "Planning may include reviewing your current profiles, identifying content themes, checking relevant competitors and setting a publishing rhythm. It should also clarify which platforms matter to your audience instead of assuming every business needs to be active everywhere."
+        ],
+        bullets: ["Business and audience review", "Content pillars and recurring themes", "Platform selection and publishing frequency", "Monthly or campaign-based content calendar"]
+      },
+      {
+        heading: "2. Content creation that fits each platform",
+        paragraphs: [
+          "Content creation can include graphic posts, carousels, stories, short-form videos, captions and creative direction. The exact mix should reflect the agreed plan, your brand assets and the resources available to capture photos or footage.",
+          "A good provider should explain what your team needs to supply and what the agency will create. For example, editing supplied footage is different from arranging an on-location shoot. Confirm those details before a package begins."
+        ]
+      },
+      {
+        heading: "3. Captions, scheduling and publishing",
+        paragraphs: [
+          "Publishing support may include writing captions, researching relevant hashtags, preparing platform-specific versions and scheduling approved posts. A calendar or approval process helps you see what is planned and request changes before content goes live.",
+          "Ask how many posts, stories or videos are included each month, which platforms are covered and whether unused content carries over. These details make it easier to compare proposals fairly."
+        ]
+      },
+      {
+        heading: "4. Community management and engagement",
+        paragraphs: [
+          "Community support can involve monitoring comments and messages, responding to routine questions and flagging enquiries that need your attention. It is important to define response hours, tone of voice and the types of conversations the provider is authorised to handle.",
+          "Some businesses need active inbox support; others only need publishing and occasional monitoring. Choose the level that matches the volume and sensitivity of your customer conversations."
+        ]
+      },
+      {
+        heading: "5. Reporting and what to do with the results",
+        paragraphs: [
+          "A monthly report should do more than list follower counts. Depending on your goals and the platform data available, it can review reach, engagement, video views, profile activity, link clicks or enquiries.",
+          "The useful part is the explanation: which topics attracted attention, what formats were worth repeating and what should change in the next content plan. Social metrics are signals to guide decisions, not a promise of sales or growth."
+        ]
+      },
+      {
+        heading: "6. Paid advertising is a separate decision",
+        paragraphs: [
+          "Organic content management and paid social advertising are related but different services. If paid campaigns are included, confirm who creates the ads, manages targeting, monitors results and reports on spend.",
+          "The advertising budget is normally paid to the platform separately from the agency's management fee. Make sure the proposal clearly separates media spend, creative production and management charges."
+        ]
+      },
+      {
+        heading: "7. Questions to ask before choosing a provider",
+        paragraphs: ["Use these questions to understand what a social media management package really covers:"],
+        bullets: ["Which platforms and profiles are included?", "How many posts, stories and short videos will be produced?", "Who supplies photos, footage, brand assets and approvals?", "Are captions, scheduling and community replies included?", "What are the response hours and escalation rules?", "What metrics will be reported, and how often?", "Are paid campaign management and ad spend separate?"]
+      },
+      {
+        heading: "Choose a scope you can maintain",
+        paragraphs: [
+          "A sustainable plan is usually more useful than an ambitious calendar that your team cannot support. Start with the channels and content formats that matter most, agree on responsibilities and review the plan after you have enough activity to learn from.",
+          "If your business needs planning, creative production and publishing support together, look for a provider that can explain the workflow and deliverables clearly before work begins."
+        ]
+      }
+    ],
+    conclusion: "Social media management should give your business a clear plan and a dependable content process—not a vague promise of instant growth. The Reel Bazar offers social media management support covering planning, creative content, publishing and reporting, with the scope agreed around your requirements.",
+    serviceLink: { label: "Explore social media management services", to: "/services/social-media-management" }
   }
 ];
 
