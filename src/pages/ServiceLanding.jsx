@@ -116,7 +116,40 @@ export default function ServiceLanding() {
 
   return (
     <>
-      <PageMetadata title={page.metaTitle} description={page.metaDescription} />
+      <PageMetadata
+        title={page.metaTitle}
+        description={page.metaDescription}
+        structuredData={{
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": "Service",
+              "name": page.title,
+              "serviceType": page.eyebrow,
+              "description": page.metaDescription,
+              "url": `https://www.thereelbazar.com/services/${slug}`,
+              "provider": {
+                "@type": "Organization",
+                "name": "The Reel Bazar",
+                "url": "https://www.thereelbazar.com/"
+              },
+              "areaServed": [
+                { "@type": "Country", "name": "United States" },
+                { "@type": "Country", "name": "United Kingdom" },
+                { "@type": "Country", "name": "Canada" }
+              ]
+            },
+            {
+              "@type": "BreadcrumbList",
+              "itemListElement": [
+                { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.thereelbazar.com/" },
+                { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.thereelbazar.com/services" },
+                { "@type": "ListItem", "position": 3, "name": page.title, "item": `https://www.thereelbazar.com/services/${slug}` }
+              ]
+            }
+          ]
+        }}
+      />
       <PageHero eyebrow={page.eyebrow} title={page.title} accent={page.accent} description={page.description} />
       <section className="rb-section">
         <div className="rb-wrap">
