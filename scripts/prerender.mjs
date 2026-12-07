@@ -54,44 +54,44 @@ function upsertHeadTag(html, pattern, tag) {
 }
 
 function withMetadata(template, route, title, description) {
-  let html = template.replace(/<title>[^<]*<\\/title>/i, `<title>${title}</title>`);
   const safeTitle = escapeAttribute(title);
+  let html = template.replace(/<title>[^<]*<\/title>/i, `<title>${safeTitle}</title>`);
   const safeDescription = escapeAttribute(description);
   const canonical = `${siteUrl}${route === "/" ? "/" : route}`;
 
   html = upsertHeadTag(
     html,
-    /<meta\\s+name=["']description["'][^>]*>/i,
+    /<meta\s+name=["']description["'][^>]*>/i,
     `<meta name="description" content="${safeDescription}" />`,
   );
   html = upsertHeadTag(
     html,
-    /<meta\\s+property=["']og:title["'][^>]*>/i,
+    /<meta\s+property=["']og:title["'][^>]*>/i,
     `<meta property="og:title" content="${safeTitle}" />`,
   );
   html = upsertHeadTag(
     html,
-    /<meta\\s+property=["']og:description["'][^>]*>/i,
+    /<meta\s+property=["']og:description["'][^>]*>/i,
     `<meta property="og:description" content="${safeDescription}" />`,
   );
   html = upsertHeadTag(
     html,
-    /<meta\\s+property=["']og:type["'][^>]*>/i,
+    /<meta\s+property=["']og:type["'][^>]*>/i,
     '<meta property="og:type" content="website" />',
   );
   html = upsertHeadTag(
     html,
-    /<meta\\s+property=["']og:url["'][^>]*>/i,
+    /<meta\s+property=["']og:url["'][^>]*>/i,
     `<meta property="og:url" content="${canonical}" />`,
   );
   html = upsertHeadTag(
     html,
-    /<meta\\s+name=["']twitter:card["'][^>]*>/i,
+    /<meta\s+name=["']twitter:card["'][^>]*>/i,
     '<meta name="twitter:card" content="summary_large_image" />',
   );
   html = upsertHeadTag(
     html,
-    /<link\\s+rel=["']canonical["'][^>]*>/i,
+    /<link\s+rel=["']canonical["'][^>]*>/i,
     `<link rel="canonical" href="${canonical}" />`,
   );
 
