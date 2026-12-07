@@ -156,6 +156,18 @@ export default function ServiceLanding() {
           </div>
         </div>
       </section>
+      {slug === "social-media-management" && (
+        <section className="rb-section">
+          <div className="rb-wrap">
+            <div className="max-w-3xl rounded-2xl border border-white/10 p-7">
+              <p className="rb-eyebrow">A useful guide</p>
+              <h2>What should social media management <em>include?</em></h2>
+              <p className="rb-subtitle mt-3">Understand the planning, content, publishing, engagement and reporting that may be part of a small-business social media package.</p>
+              <Link className="rb-button rb-outline mt-6" to="/blog/what-social-media-management-includes">Read the guide ↗</Link>
+            </div>
+          </div>
+        </section>
+      )}
       <section className="rb-section">
         <div className="rb-wrap">
           <div className="rounded-3xl border border-white/10 p-8 md:p-12">
