@@ -29,11 +29,13 @@ export default function Reels() {
     <section className="rb-section rb-reels" aria-labelledby="rb-reels-title">
       <div className="rb-wrap">
         <Reveal variant="heading">
-          <p className="rb-eyebrow">Feedback</p>
+          <p className="rb-eyebrow">Client feedback</p>
           <h2 id="rb-reels-title" className="rb-homework">
-            Testimonial. <em>Video.</em>
+            Hear it from our <em>clients.</em>
           </h2>
-         
+          <p className="rb-subtitle">
+            A few words from people who have worked with The Reel Bazar.
+          </p>
         </Reveal>
 
         <div className="rb-project-grid">
