@@ -4,7 +4,7 @@ import { FaXTwitter } from "react-icons/fa6";
 
 const links = [
   { label: "Home", to: "/" },
-  { label: "Services", to: "/services" },
+  { label: "Services & pricing", to: "/services" },
   { label: "Portfolio", to: "/case-study" },
   { label: "About", to: "/about-us" },
   { label: "FAQ", to: "/faq" },
@@ -12,12 +12,11 @@ const links = [
 ];
 
 const services = [
-  { label: "Video editing", to: "/services" },
-  { label: "Website development", to: "/services" },
-  { label: "Social media management", to: "/services" },
+  { label: "Video editing", to: "/services/video-editing" },
+  { label: "Website design & development", to: "/services/website-design-development" },
+  { label: "Social media management", to: "/services/social-media-management" },
 ];
 
-const phoneNumber = "+923422755150";
 const whatsappUrl = "https://wa.me/923422755150";
 const emailUrl = "mailto:contact@thereelbazar.com";
 const socialLinks = [
