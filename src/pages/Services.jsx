@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Link } from "react-router-dom";
 import PageHero from "../components/PageHero";
 import Pricing from "../components/Pricing";
 import PageMetadata from "../components/PageMetadata";
@@ -14,8 +15,37 @@ const Services = () => {
 
   return (
     <>
-      <PageMetadata title="Services & Pricing | Video Editing, Social Media Management & Website Development | TheReelBazar" description="Explore TheReelBazar video editing, website development and social media management packages, pricing, and add-ons." />
-      <PageHero eyebrow="Services & pricing" title="Everything your brand needs to be" accent="seen."/>
+      <PageMetadata
+        title="Video Editing & Digital Services | The Reel Bazar"
+        description="Compare video editing, social media management and website design packages from The Reel Bazar. Find the right creative support for your brand."
+      />
+      <PageHero
+        eyebrow="Services & pricing"
+        title="Creative support for"
+        accent="what’s next."
+        description="Explore professional video editing, social media management and website design and development. Choose a service or bring all three together."
+      />
+      <section className="rb-section">
+        <div className="rb-wrap">
+          <div className="grid grid-cols-1 gap-5 md:grid-cols-3">
+            <article>
+              <h2>Video editing</h2>
+              <p>Editing for short-form social content, YouTube videos, explainers and ongoing creator workflows.</p>
+              <Link to="/services/video-editing">Explore video editing ↗</Link>
+            </article>
+            <article>
+              <h2>Social media management</h2>
+              <p>Content planning, creative production, publishing and engagement support for your social channels.</p>
+              <Link to="/services/social-media-management">Explore social media support ↗</Link>
+            </article>
+            <article>
+              <h2>Website design & development</h2>
+              <p>Responsive business and personal brand websites with clear page structure and essential SEO setup.</p>
+              <Link to="/services/website-design-development">Explore website services ↗</Link>
+            </article>
+          </div>
+        </div>
+      </section>
       <nav className="rb-service-jumps rb-wrap" aria-label="Choose a service">
         {tabs.map((tab) => (
           <button
