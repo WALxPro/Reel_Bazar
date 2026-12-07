@@ -1,6 +1,8 @@
 import { useEffect } from "react";
 
 export default function PageMetadata({ title, description, structuredData }) {
+  const structuredDataJson = structuredData ? JSON.stringify(structuredData) : "";
+
   useEffect(() => {
     document.title = title;
     const meta = document.querySelector('meta[name="description"]');
@@ -12,18 +14,18 @@ export default function PageMetadata({ title, description, structuredData }) {
     const existingScript = document.querySelector('script[data-page-structured-data]');
     existingScript?.remove();
 
-    if (structuredData) {
+    if (structuredDataJson) {
       const script = document.createElement("script");
       script.type = "application/ld+json";
       script.dataset.pageStructuredData = "true";
-      script.textContent = JSON.stringify(structuredData);
+      script.textContent = structuredDataJson;
       document.head.appendChild(script);
     }
 
     return () => {
       document.querySelector('script[data-page-structured-data]')?.remove();
     };
-  }, [title, description, structuredData]);
+  }, [title, description, structuredDataJson]);
 
   return null;
 }
