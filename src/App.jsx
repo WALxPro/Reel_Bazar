@@ -10,6 +10,7 @@ import FAQ from "./pages/FAQ";
 import SingleCaseStudy from "./pages/SingleCaseStudy";
 import Contact from "./pages/Contact";
 import Services from "./pages/Services";
+import ServiceLanding from "./pages/ServiceLanding";
 import Footer from "./components/Footer";
 import ScrollToTop from "./components/ScrollToTop";
 import WhatsAppButton from "./components/WhatsAppButton";
@@ -17,47 +18,21 @@ import WhatsAppButton from "./components/WhatsAppButton";
 export default function App() {
   return (
     <>
-            <ScrollToTop />
-
+      <ScrollToTop />
       <Navbar />
-
       <Routes>
         <Route path="/" element={<Home />} />
-
-        <Route 
-          path="/about-us" 
-          element={<About />} 
-        />
-
-        <Route 
-          path="/case-study" 
-          element={<CaseStudy />} 
-        />
-
-        <Route 
-          path="/trust" 
-          element={<Trust />} 
-        />
-
-        <Route 
-          path="/faq" 
-          element={<FAQ />} />
-        <Route 
-          path="/services" 
-          element={<Services />} />
-        <Route 
-          path="/contact" 
-          element={<Contact />} />
-
-        <Route
-  path="/case-study/:slug"
-  element={<SingleCaseStudy />} />
-
-
+        <Route path="/about-us" element={<About />} />
+        <Route path="/case-study" element={<CaseStudy />} />
+        <Route path="/trust" element={<Trust />} />
+        <Route path="/faq" element={<FAQ />} />
+        <Route path="/services" element={<Services />} />
+        <Route path="/services/:slug" element={<ServiceLanding />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/case-study/:slug" element={<SingleCaseStudy />} />
       </Routes>
-
-      <Footer/>
-      <WhatsAppButton/>
+      <Footer />
+      <WhatsAppButton />
     </>
   );
 }
