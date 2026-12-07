@@ -27,19 +27,19 @@ const Services = () => {
       />
       <section className="rb-section">
         <div className="rb-wrap">
-          <div className="grid grid-cols-1 gap-5 md:grid-cols-3">
+          <div className="rb-service-overview-grid">
             <article>
-              <h2>Video editing</h2>
+              <h2 className="rb-service-overview-title">Video editing</h2>
               <p>Editing for short-form social content, YouTube videos, explainers and ongoing creator workflows.</p>
               <Link to="/services/video-editing">Explore video editing ↗</Link>
             </article>
             <article>
-              <h2>Social media management</h2>
+              <h2 className="rb-service-overview-title">Social media management</h2>
               <p>Content planning, creative production, publishing and engagement support for your social channels.</p>
               <Link to="/services/social-media-management">Explore social media support ↗</Link>
             </article>
             <article>
-              <h2>Website design & development</h2>
+              <h2 className="rb-service-overview-title">Website design &amp; development</h2>
               <p>Responsive business and personal brand websites with clear page structure and essential SEO setup.</p>
               <Link to="/services/website-design-development">Explore website services ↗</Link>
             </article>
