@@ -18,9 +18,51 @@ export default function BlogPost() {
     );
   }
 
+  const articleUrl = `https://www.thereelbazar.com/blog/${post.slug}`;
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "headline": post.title,
+        "description": post.metaDescription,
+        "articleSection": post.category,
+        "inLanguage": "en",
+        "mainEntityOfPage": {
+          "@type": "WebPage",
+          "@id": articleUrl
+        },
+        "url": articleUrl,
+        "author": {
+          "@type": "Organization",
+          "name": "The Reel Bazar",
+          "url": "https://www.thereelbazar.com/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "The Reel Bazar",
+          "url": "https://www.thereelbazar.com/"
+        },
+        "isPartOf": {
+          "@type": "Blog",
+          "name": "The Reel Bazar Insights",
+          "url": "https://www.thereelbazar.com/blog"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.thereelbazar.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Insights", "item": "https://www.thereelbazar.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": post.title, "item": articleUrl }
+        ]
+      }
+    ]
+  };
+
   return (
     <>
-      <PageMetadata title={post.metaTitle} description={post.metaDescription} />
+      <PageMetadata title={post.metaTitle} description={post.metaDescription} structuredData={structuredData} />
       <article className="rb-section">
         <div className="rb-wrap">
           <div className="mx-auto max-w-3xl">
