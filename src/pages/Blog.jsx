@@ -27,7 +27,7 @@ export default function Blog() {
             {blogPosts.map((post) => (
               <article key={post.slug} className="flex flex-col rounded-2xl border border-white/10 bg-white/[0.02] p-6">
                 <p className="rb-eyebrow">{post.category} · {post.readTime}</p>
-                <h2 className="text-2xl leading-tight">{post.title}</h2>
+                <h2 className="rb-blog-card-title">{post.title}</h2>
                 <p className="my-5 flex-1 text-white/75">{post.excerpt}</p>
                 <Link className="rb-button rb-outline self-start" to={`/blog/${post.slug}`}>Read article ↗</Link>
               </article>
