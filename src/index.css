@@ -3353,3 +3353,23 @@ h3 em {
     font-size: clamp(25px, 5vw, 32px);
   }
 }
+
+/* Blog listing cards: use the cleaner body typeface for readable editorial headings. */
+.rb-blog-card-title {
+  max-width: 100%;
+  margin: 0;
+  color: var(--tx);
+  font-family: "Manrope", sans-serif;
+  font-size: clamp(21px, 1.75vw, 25px);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+  overflow-wrap: break-word;
+  text-wrap: pretty;
+}
+@media (max-width: 600px) {
+  .rb-blog-card-title {
+    font-size: 22px;
+    line-height: 1.22;
+  }
+}
