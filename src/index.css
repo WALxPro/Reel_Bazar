@@ -3373,3 +3373,26 @@ h3 em {
     line-height: 1.22;
   }
 }
+
+
+/* Site-wide heading system: clean, consistent typography across every page. */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Manrope", sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+
+/* Keep the existing editorial accent treatment while standardising heading type. */
+h1 em,
+h2 em,
+h3 em {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-weight: 400;
+  letter-spacing: 0;
+}
