@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 
-export default function PageMetadata({ title, description, structuredData }) {
+export default function PageMetadata({ title, description, structuredData, canonicalUrl }) {
   const structuredDataJson = structuredData ? JSON.stringify(structuredData) : "";
 
   useEffect(() => {
@@ -10,6 +10,18 @@ export default function PageMetadata({ title, description, structuredData }) {
       throw new Error('Missing required meta[name="description"] element.');
     }
     meta.setAttribute("content", description);
+
+    // Only override the document-level canonical when a page supplies its own URL.
+    // This keeps the homepage default intact while allowing route-specific canonicals.
+    if (canonicalUrl) {
+      let canonical = document.querySelector('link[rel="canonical"]');
+      if (!canonical) {
+        canonical = document.createElement("link");
+        canonical.setAttribute("rel", "canonical");
+        document.head.appendChild(canonical);
+      }
+      canonical.setAttribute("href", canonicalUrl);
+    }
 
     const existingScript = document.querySelector('script[data-page-structured-data]');
     existingScript?.remove();
@@ -25,7 +37,7 @@ export default function PageMetadata({ title, description, structuredData }) {
     return () => {
       document.querySelector('script[data-page-structured-data]')?.remove();
     };
-  }, [title, description, structuredDataJson]);
+  }, [title, description, structuredDataJson, canonicalUrl]);
 
   return null;
 }
