@@ -96,6 +96,38 @@ const servicePages = {
       ["Can you match the style of my existing videos?", "Yes. Send a few examples and any brand guidelines. We use them to guide caption style, pacing, transitions, graphics and sound."]
     ]
   },
+  "podcast-to-shorts-editing": {
+    eyebrow: "Podcast-to-Shorts editing",
+    title: "Podcast-to-Shorts",
+    accent: "editing services.",
+    description: "Turn full podcast episodes and interviews into focused vertical clips for YouTube Shorts, Instagram Reels and TikTok—without taking over your recording workflow.",
+    metaTitle: "Podcast-to-Shorts Editing Services | The Reel Bazar",
+    metaDescription: "Repurpose podcast episodes into polished short-form clips for YouTube Shorts, Instagram Reels and TikTok. Clip selection, captions and editing by The Reel Bazar.",
+    intro: "Your podcast may contain several useful stories, opinions and practical takeaways in every episode. The Reel Bazar helps creators, hosts and brands turn those longer recordings into standalone short-form videos. Share the episode or recording link with a little context; our team can review the material, identify suitable moments and prepare clips in a consistent style.",
+    sections: [
+      {
+        title: "Find the moments worth sharing",
+        body: "A useful clip needs more than a random cut from a long conversation. We look for moments with a clear point, story or takeaway, then shape each selection so a viewer who has not watched the full episode can still follow it.",
+        points: ["Review of supplied podcast or interview footage", "Selection of self-contained moments and useful quotes", "Tighter openings and context where needed", "Clip lengths planned around the subject and platform"]
+      },
+      {
+        title: "Edit each clip for vertical platforms",
+        body: "We turn selected moments into clean vertical videos while keeping the speaker and the message at the centre. Captions, reframing, sound treatment and supporting visuals are used where they improve clarity and fit your existing content style.",
+        points: ["9:16 vertical framing for Shorts, Reels and TikTok", "Readable, accurately timed captions", "Speaker-focused cuts and thoughtful pacing", "Audio cleanup, sound design and subtle graphics"]
+      },
+      {
+        title: "Build a repeatable workflow for every episode",
+        body: "For regular shows, a consistent process makes it easier to publish between full episodes. We can agree on clip quantities, visual references, delivery batches and review steps so your team knows what to expect after each recording.",
+        points: ["One-off episode repurposing or recurring batches", "Consistent captions and visual treatment", "Agreed delivery schedule and revision process", "Ready-to-review video files for your publishing workflow"]
+      }
+    ],
+    faqs: [
+      ["Do I need to choose the timestamps myself?", "No. You can share the full episode and any topics you want us to prioritise. We can review the recording and identify suitable moments for short clips."],
+      ["Which platforms are the clips prepared for?", "We can prepare vertical edits for YouTube Shorts, Instagram Reels and TikTok. Tell us where you plan to publish so we can account for the intended format."],
+      ["Can you work with a video or audio-only podcast?", "Video recordings are best when you want speaker-led clips. If you have audio-only material, we can discuss a suitable visual approach before the project starts."],
+      ["Can this be an ongoing service for each episode?", "Yes. We can agree on a recurring workflow, including the number of clips, delivery schedule, style references and review process."]
+    ]
+  },
   "social-media-management": {
     eyebrow: "Social media",
     title: "Social media management",
