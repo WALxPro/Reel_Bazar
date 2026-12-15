@@ -265,6 +265,169 @@ const blogPosts = [
     conclusion: "Social media management should give your business a clear plan and a dependable content process—not a vague promise of instant growth. The Reel Bazar offers social media management support covering planning, creative content, publishing and reporting, with the scope agreed around your requirements.",
     serviceLink: { label: "Explore social media management services", to: "/services/social-media-management" }
   }
-];
+,
+  {
+    "slug": "youtube-video-editing-checklist",
+    "category": "YouTube video editing",
+    "title": "What Makes a Good YouTube Video Edit? A Creator’s Checklist",
+    "excerpt": "A practical checklist for reviewing YouTube video editing, from story structure and pacing to audio, B-roll, graphics and final delivery.",
+    "metaTitle": "YouTube Video Editing Checklist for Creators | The Reel Bazar",
+    "metaDescription": "Learn what to look for in a YouTube video edit, including storytelling, pacing, audio, B-roll, graphics and a reliable review workflow.",
+    "readTime": "7 min read",
+    "intro": "A good YouTube edit is not simply a video with the pauses removed and a few effects added. It should help viewers follow the idea, stay oriented through the story and hear every important point clearly. Whether you edit your own videos or work with an editor, this checklist can help you judge the finished result.",
+    "sections": [
+      {
+        "heading": "1. The video has a clear structure",
+        "paragraphs": [
+          "Before looking at transitions or motion graphics, check whether the video makes sense from beginning to end. The opening should establish the subject and give viewers a reason to keep watching. Each section should lead naturally into the next, without repeating points or jumping between ideas without explanation.",
+          "For tutorials and educational videos, the order matters: viewers should understand what they are learning, what they need and what to do next. Interviews and commentary may need a different structure, but the central thread should still be easy to follow."
+        ]
+      },
+      {
+        "heading": "2. The pacing feels natural",
+        "paragraphs": [
+          "A strong edit removes distractions, not every pause. Long gaps, repeated takes and sections that do not add anything can often be tightened. But cutting every breath or switching shots constantly can make a useful explanation feel rushed.",
+          "Watch the video at normal speed and notice where your attention drifts. If a section feels slow, ask whether it needs a tighter cut, a visual example or a clearer explanation. The answer is not always another zoom or sound effect."
+        ]
+      },
+      {
+        "heading": "3. B-roll and screen visuals add context",
+        "paragraphs": [
+          "Supporting footage should help explain what the speaker is discussing. Use B-roll, screen recordings, product shots, diagrams or on-screen examples when they make an idea easier to understand. Avoid visuals that look impressive but have little connection to the point being made.",
+          "Check that inserted footage appears at the right moment and does not cover important information. If a video includes software demonstrations or tutorials, make sure the screen content is readable at the final viewing size."
+        ]
+      },
+      {
+        "heading": "4. Audio is clear and consistent",
+        "paragraphs": [
+          "Viewers may tolerate a simple visual style, but distracting audio can make a video difficult to finish. Speech should be easy to hear, volume should remain consistent between clips and background music should sit comfortably beneath the voice.",
+          "Listen with headphones for unwanted noise, abrupt edits, harsh volume changes and music that competes with the speaker. Sound effects should be used with restraint and should support a moment rather than interrupt it."
+        ]
+      },
+      {
+        "heading": "5. Graphics support the message",
+        "paragraphs": [
+          "Titles, lower thirds, callouts and motion graphics can make information easier to scan. They should be consistent with the channel’s style and remain on screen long enough to be read. Keep important text away from edges where it may be cropped on different screens.",
+          "Not every sentence needs an animation. Use graphics when they clarify a name, explain a process, highlight a key detail or help viewers remember an important point."
+        ]
+      },
+      {
+        "heading": "6. The final export is ready to publish",
+        "paragraphs": [
+          "Review the complete export—not only the editing timeline. Check the beginning and ending, audio levels, spelling, visual glitches, missing media and any accidental black frames. Confirm that the aspect ratio, resolution and file format match the intended upload.",
+          "For recurring videos, keep a simple style reference for fonts, colours, music, graphics and export settings. It makes future edits more consistent and reduces the need to explain the same preferences every time."
+        ],
+        "bullets": [
+          "The opening introduces the topic clearly",
+          "Sections follow a logical order",
+          "Cuts remove distractions without making speech unnatural",
+          "B-roll and graphics clarify the subject",
+          "Speech and music are balanced",
+          "Titles and captions are readable",
+          "The final file has been watched from start to finish"
+        ]
+      },
+      {
+        "heading": "7. Make feedback specific",
+        "paragraphs": [
+          "If you work with a YouTube video editor, useful feedback points to a moment and explains what needs to change. For example: “At 04:12, the explanation jumps ahead—please keep the sentence that introduces the example.” This is more actionable than saying only that the middle feels slow.",
+          "Share a reference video, explain what you like about it and identify any parts of your own style that should remain. Agree on deliverables, review rounds and turnaround before the project begins."
+        ]
+      }
+    ],
+    "conclusion": "A strong YouTube edit makes the content easier to watch without taking attention away from the person or idea behind it. If you need support with long-form videos, interviews, tutorials or talking-head content, explore our YouTube video editing services.",
+    "relatedLinks": [
+      {
+        "label": "YouTube video editing services",
+        "to": "/services/youtube-video-editing"
+      }
+    ],
+    "serviceLink": {
+      "label": "Explore YouTube video editing",
+      "to": "/services/youtube-video-editing"
+    }
+  },
+  {
+    "slug": "short-form-video-editing-checklist",
+    "category": "Short-form video editing",
+    "title": "How to Make Short-Form Videos Clear, Watchable and Ready to Post",
+    "excerpt": "A practical guide to editing Reels, TikToks and YouTube Shorts, covering hooks, context, pacing, captions, framing and platform-ready exports.",
+    "metaTitle": "Short-Form Video Editing Checklist | Reels, TikTok & Shorts",
+    "metaDescription": "Improve short-form video editing with a clear opening, natural pacing, readable captions, strong framing and platform-ready exports for Reels, TikTok and Shorts.",
+    "readTime": "7 min read",
+    "intro": "A short video has limited time to make its point, but that does not mean every second needs an effect or a rapid cut. Good short-form editing makes the idea clear, keeps the story moving and gives viewers enough context to understand why the clip matters.",
+    "sections": [
+      {
+        "heading": "1. Choose one idea for each clip",
+        "paragraphs": [
+          "Start by deciding what the viewer should take away from the video. A clip that tries to explain five unrelated points can feel crowded, especially when someone is watching on a phone. Give each Reel, TikTok or YouTube Short one main subject, moment or useful takeaway.",
+          "If you are cutting clips from a podcast, interview or longer YouTube video, choose sections that can stand on their own. A strong moment from the original recording may still need a short setup so a new viewer understands the context."
+        ]
+      },
+      {
+        "heading": "2. Make the opening specific",
+        "paragraphs": [
+          "The first few seconds should tell viewers what the clip is about. A direct question, a useful statement or a moment that introduces the result can work well when it genuinely reflects the rest of the video.",
+          "Avoid adding a dramatic hook that the clip does not deliver on. The opening should create interest without misleading the viewer or making the speaker sound unlike themselves."
+        ]
+      },
+      {
+        "heading": "3. Tighten the edit without rushing the speaker",
+        "paragraphs": [
+          "Remove repeated phrases, unnecessary gaps and detours that do not support the main idea. Keep the natural rhythm of the speaker where it helps the message feel human. A fast edit is not automatically an effective one.",
+          "Use zooms, angle changes and cutaways when they add emphasis or help hide a necessary cut. If every sentence has the same visual treatment, the clip can become tiring rather than engaging."
+        ]
+      },
+      {
+        "heading": "4. Make captions easy to read",
+        "paragraphs": [
+          "Captions help viewers follow speech when audio is off and can make key phrases easier to notice. Check spelling, timing and line breaks carefully. Keep the text large enough for a phone screen, but avoid covering faces, products or important details.",
+          "Use a consistent type style and highlight only the words that deserve emphasis. Too many colours, bouncing words or oversized captions can compete with the actual message."
+        ]
+      },
+      {
+        "heading": "5. Use sound and visuals with a purpose",
+        "paragraphs": [
+          "Clean speech should remain the priority. Balance background music beneath the voice and use sound effects only where they support a transition, action or point of emphasis. Check the whole clip with headphones before export.",
+          "B-roll, screenshots and motion graphics can make an idea more concrete. Choose visuals that relate directly to what is being said, and make sure inserted text or screen recordings are still legible in a vertical frame."
+        ]
+      },
+      {
+        "heading": "6. Check the vertical frame and platform safe areas",
+        "paragraphs": [
+          "A 9:16 export is a common starting point for vertical short-form content, but the important content must also sit comfortably within the visible area. Platform buttons, captions and interface elements can cover parts of the frame.",
+          "Check that faces, subtitles, logos and product details are not too close to the edges. Watch the exported video on a phone if possible, because a timeline preview on a desktop can hide small-screen problems."
+        ],
+        "bullets": [
+          "One clear idea per clip",
+          "An opening that matches the actual content",
+          "Natural speech with distracting pauses removed",
+          "Accurate, readable captions",
+          "Balanced speech, music and sound effects",
+          "Relevant B-roll and graphics",
+          "Important visuals kept clear of interface overlays"
+        ]
+      },
+      {
+        "heading": "7. Give each platform the right final check",
+        "paragraphs": [
+          "The same vertical video may be suitable for Instagram Reels, TikTok and YouTube Shorts, but review the final upload requirements and presentation for the destination platform. Check the title or caption, cover frame, audio, export quality and any platform-specific text before publishing.",
+          "Keep a clean master export so you can make platform-specific versions later without repeatedly compressing an already exported file."
+        ]
+      }
+    ],
+    "conclusion": "Short-form editing works best when the idea leads and the effects follow. If you want help turning raw footage, talking-head recordings or longer videos into polished vertical clips, take a look at our short-form video editing services.",
+    "relatedLinks": [
+      {
+        "label": "Short-form video editing services",
+        "to": "/services/short-form-video-editing"
+      }
+    ],
+    "serviceLink": {
+      "label": "Explore short-form video editing",
+      "to": "/services/short-form-video-editing"
+    }
+  }
+]; 
 
 export default blogPosts;
