@@ -8,18 +8,18 @@ const servicePages = {
     title: "Video editing",
     accent: "services.",
     description: "Professional video editing for creators, brands and businesses that want polished content without managing the post-production themselves.",
-    metaTitle: "Video Editing Services | The Reel Bazar",
-    metaDescription: "Get professional video editing for Instagram Reels, TikTok, YouTube Shorts and long-form videos. Explore editing services from The Reel Bazar.",
-    intro: "From a single social video to a regular publishing schedule, The Reel Bazar edits footage into clear, well-paced content that fits your voice and brand. We work with your footage, references and goals to shape each edit around the platform and audience.",
+    metaTitle: "Professional Video Editing Services | The Reel Bazar",
+    metaDescription: "Work with a remote video editing team for Instagram Reels, TikTok, YouTube Shorts and YouTube videos. Get polished edits from The Reel Bazar.",
+    intro: "The Reel Bazar provides remote video editing for creators, personal brands and businesses, including clients in the USA, UK and Canada. Send your footage, brief and reference links; our editors shape each video around your voice, audience and publishing goals.",
     sections: [
       {
         title: "Short-form video editing for social media",
-        body: "Make every second count with platform-ready edits for Instagram Reels, TikTok and YouTube Shorts. We shape the opening, remove pauses that interrupt the flow, and use captions and supporting visuals where they help the message land.",
+        body: "Turn raw footage into engaging vertical content with short-form video editing for Instagram Reels, TikTok and YouTube Shorts. We refine the hook and pacing, remove distracting pauses, and add captions, sound design and supporting visuals that help the message land.",
         points: ["Clean cuts and natural pacing", "Readable captions and on-screen text", "Sound design, music and subtle motion graphics", "Vertical exports prepared for social platforms"]
       },
       {
         title: "YouTube and long-form video editing",
-        body: "Longer videos need structure as well as clean cuts. We organise the footage, refine the story, improve transitions between sections and add graphics or audio details that support the content without distracting from it.",
+        body: "Our YouTube video editing service focuses on clear storytelling as well as clean cuts. We organise footage, tighten the narrative, refine transitions and add B-roll, motion graphics or audio details where they support the subject.",
         points: ["Talking-head and educational videos", "YouTube videos, interviews and explainers", "Story-led pacing, graphics and lower thirds", "Audio cleanup, colour correction and final exports"]
       },
       {
@@ -30,7 +30,7 @@ const servicePages = {
     ],
     faqs: [
       ["What types of videos do you edit?", "We edit short-form videos for Reels, TikTok and YouTube Shorts, as well as YouTube long-form content, talking-head videos, explainers and promotional videos."],
-      ["How long does video editing take?", "Short-form videos are typically delivered within 1–2 days. Long-form projects usually take 3–5 days, depending on the footage, length and complexity."],
+      ["How long does video editing take?", "Short-form videos are typically delivered within 1–2 days. Long-form projects usually take 3–5 days, depending on the footage, length and complexity. We confirm the turnaround before a project starts."],
       ["Can you follow my existing editing style?", "Yes. Share examples, brand assets and any editing notes. We use those references to guide pacing, captions, graphics and the overall look."]
     ]
   },
@@ -39,9 +39,9 @@ const servicePages = {
     title: "Social media management",
     accent: "services.",
     description: "Practical social media support for businesses and creators who need a consistent, well-planned presence across their channels.",
-    metaTitle: "Social Media Management Services | The Reel Bazar",
-    metaDescription: "Plan, create, schedule and manage social media content with The Reel Bazar. Support for Instagram, Facebook, TikTok, YouTube and LinkedIn.",
-    intro: "Good social media takes more than posting whenever there is time. The Reel Bazar helps plan a realistic content schedule, prepare platform-ready creative and keep your brand presence consistent, while you stay focused on running your business.",
+    metaTitle: "Social Media Management for Brands | The Reel Bazar",
+    metaDescription: "Keep your brand active with social media planning, content creation, scheduling and reporting for Instagram, Facebook, TikTok, YouTube and LinkedIn.",
+    intro: "The Reel Bazar supports businesses and creators with practical social media management, from monthly content planning to creative production and publishing. We build a manageable workflow around your platforms, audience, brand voice and available resources.",
     sections: [
       {
         title: "A content plan shaped around your business",
@@ -70,9 +70,9 @@ const servicePages = {
     title: "Website design",
     accent: "& development.",
     description: "Responsive, thoughtfully designed websites for small businesses, personal brands and growing teams that need a stronger online presence.",
-    metaTitle: "Website Design & Development Services | The Reel Bazar",
-    metaDescription: "Build a responsive business or portfolio website with The Reel Bazar. Custom design, mobile-friendly development and essential SEO setup.",
-    intro: "Your website should explain what you offer, build confidence and make it easy for the right people to take the next step. We design and develop websites around your brand, audience and business goals, from focused landing pages to larger business websites.",
+    metaTitle: "Website Design & Development | The Reel Bazar",
+    metaDescription: "Get a custom, mobile-friendly business, service or personal brand website with clear page structure, contact paths and essential on-page SEO.",
+    intro: "The Reel Bazar designs and develops websites for small businesses, service providers, creators and personal brands. Each project is planned around what visitors need to know, the action you want them to take and the content that makes your business credible.",
     sections: [
       {
         title: "Website design for small businesses and personal brands",
