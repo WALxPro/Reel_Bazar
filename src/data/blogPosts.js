@@ -59,6 +59,10 @@ const blogPosts = [
       }
     ],
     conclusion: "The best editing relationship is one that makes publishing easier while keeping your content recognisably yours. Compare the creative work, the process and the agreed scope together—not just the price. If you already know the kind of support you need, explore our video editing services or send the team a brief.",
+    relatedLinks: [
+      { label: "YouTube video editing", to: "/services/youtube-video-editing" },
+      { label: "Short-form video editing", to: "/services/short-form-video-editing" }
+    ],
     serviceLink: { label: "Explore video editing services", to: "/services/video-editing" }
   },
   {
@@ -116,6 +120,10 @@ const blogPosts = [
       }
     ],
     conclusion: "Neither format is automatically better. The strongest workflow starts with the purpose of each video, then adapts the structure, pacing and graphics to match. The Reel Bazar supports short-form and long-form projects as part of its video editing services.",
+    relatedLinks: [
+      { label: "YouTube video editing", to: "/services/youtube-video-editing" },
+      { label: "Short-form video editing", to: "/services/short-form-video-editing" }
+    ],
     serviceLink: { label: "See our video editing services", to: "/services/video-editing" }
   },
   {
