@@ -34,6 +34,68 @@ const servicePages = {
       ["Can you follow my existing editing style?", "Yes. Share examples, brand assets and any editing notes. We use those references to guide pacing, captions, graphics and the overall look."]
     ]
   },
+  "youtube-video-editing": {
+    eyebrow: "YouTube video editing",
+    title: "YouTube video",
+    accent: "editing services.",
+    description: "Thoughtful long-form editing for creators and brands who want clear storytelling, a consistent channel style and videos that are ready to publish.",
+    metaTitle: "YouTube Video Editing Services | The Reel Bazar",
+    metaDescription: "Get professional YouTube video editing for talking-head videos, tutorials, interviews and creator content. Story-led editing from The Reel Bazar.",
+    intro: "The Reel Bazar works with creators, experts and businesses who publish on YouTube and need dependable post-production support. Share your footage, outline and references; our team shapes the material into a polished video while keeping your voice and subject at the centre.",
+    sections: [
+      {
+        title: "Long-form editing built around the story",
+        body: "A strong YouTube edit should make the subject easy to follow. We organise footage, tighten sections that lose momentum and build a clear flow without forcing unnecessary effects or an over-edited style.",
+        points: ["Talking-head and educational videos", "Interviews, commentary and explainers", "Clean cuts, pacing and story structure", "B-roll and supporting visuals where useful"]
+      },
+      {
+        title: "Graphics, sound and finishing",
+        body: "The finishing details should support the information on screen. We use graphics, audio treatment and colour adjustments to make the final video feel cohesive and comfortable to watch.",
+        points: ["Titles, lower thirds and motion graphics", "Audio balancing and sound design", "Colour correction and consistent visuals", "Export settings prepared for YouTube"]
+      },
+      {
+        title: "A manageable process for regular uploads",
+        body: "Send your footage with a brief and any examples that show the style you want. We confirm the scope and delivery schedule, share a first cut for review and apply the agreed feedback before handing over the final file.",
+        points: ["Clear project brief and reference review", "Agreed delivery schedule before editing", "Feedback and revision rounds", "Consistent style across recurring videos"]
+      }
+    ],
+    faqs: [
+      ["What kind of YouTube videos can you edit?", "We can edit talking-head videos, tutorials, interviews, educational content, commentary, explainers and other creator or business videos."],
+      ["Can you edit videos on a recurring schedule?", "Yes. We can discuss a recurring workflow for weekly or monthly uploads and agree on scope, footage handover and delivery dates."],
+      ["Do you add B-roll, graphics and sound design?", "Yes, where they support the subject and agreed creative direction. We can include B-roll, titles, motion graphics, audio cleanup and colour correction in the project scope."]
+    ]
+  },
+  "short-form-video-editing": {
+    eyebrow: "Short-form video editing",
+    title: "Short-form video",
+    accent: "editing services.",
+    description: "Platform-ready editing for Reels, TikTok and YouTube Shorts, shaped to your voice, audience and the way people watch on mobile.",
+    metaTitle: "Short-Form Video Editing Services | The Reel Bazar",
+    metaDescription: "Get professional Instagram Reels, TikTok and YouTube Shorts editing with strong pacing, readable captions, sound design and clean vertical exports.",
+    intro: "The Reel Bazar turns raw clips, talking-head footage and existing long-form content into concise vertical videos. We focus on a clear opening, natural pacing and visual details that help the idea come across without making every edit feel like the same template.",
+    sections: [
+      {
+        title: "Reels, TikTok and YouTube Shorts",
+        body: "Each platform has its own viewing habits, but the edit still needs to sound and feel like you. We shape the opening, remove distracting pauses and keep the main point easy to follow from start to finish.",
+        points: ["Instagram Reels and TikTok videos", "YouTube Shorts and vertical clips", "Hook refinement and clean pacing", "Platform-ready 9:16 exports"]
+      },
+      {
+        title: "Captions and creative finishing",
+        body: "Captions and effects should make the message clearer, not compete with it. We use readable text, considered motion and sound details that fit your content style and audience.",
+        points: ["Readable, well-timed captions", "Sound design and music selection", "Motion graphics and supporting visuals", "Colour correction and final quality checks"]
+      },
+      {
+        title: "One-off edits or a repeatable content flow",
+        body: "You can send individual clips or a batch of footage. If you are repurposing a podcast, interview or YouTube video, share the source and any preferred moments; we can identify suitable sections and edit them into standalone short clips.",
+        points: ["Single-video and batch editing", "Repurposing long-form footage into clips", "Style references and brand consistency", "Agreed review and revision process"]
+      }
+    ],
+    faqs: [
+      ["Which platforms do you edit short videos for?", "We prepare vertical videos for Instagram Reels, TikTok and YouTube Shorts, with exports suited to the agreed platform requirements."],
+      ["Can you find clips in my existing YouTube video or podcast?", "Yes. Share the source video and any context or topics to prioritise. We can review it for suitable moments and edit selected clips into short-form content."],
+      ["Can you match the style of my existing videos?", "Yes. Send a few examples and any brand guidelines. We use them to guide caption style, pacing, transitions, graphics and sound."]
+    ]
+  },
   "social-media-management": {
     eyebrow: "Social media",
     title: "Social media management",
