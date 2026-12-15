@@ -428,6 +428,37 @@ const blogPosts = [
       "to": "/services/short-form-video-editing"
     }
   }
+
+,
+  {
+    slug: "how-to-turn-a-podcast-into-short-form-videos",
+    category: "Podcast content repurposing",
+    title: "How to Turn a Podcast into Short-Form Videos People Can Follow",
+    excerpt: "A practical guide to finding strong podcast moments, shaping standalone clips and preparing vertical videos for Reels, TikTok and YouTube Shorts.",
+    metaTitle: "How to Turn a Podcast into Short-Form Videos | The Reel Bazar",
+    metaDescription: "Learn how to repurpose podcast episodes into short-form videos with clear context, strong openings, readable captions, clean audio and platform-ready edits.",
+    readTime: "7 min read",
+    intro: "A single podcast episode can contain several useful ideas, memorable stories and practical takeaways. Turning those moments into short-form videos is not simply a matter of cutting a few minutes out of the recording. Each clip needs to make sense to someone who has never watched the full episode.",
+    sections: [
+      { heading: "1. Start with the episode, not the timeline", paragraphs: ["Before editing, review the recording and note moments that contain a complete thought: a useful answer, a clear opinion, a short story, a surprising detail or a practical tip. Look for sections that have a beginning, a point and a natural finish.", "A loud reaction or an interesting sentence may catch attention, but it will not always make a useful clip. Keep the audience and the purpose of the podcast in mind when choosing what to publish."], bullets: ["Practical advice that solves one specific problem", "A concise answer to a common question", "A personal story with a clear takeaway", "A respectful disagreement or useful perspective", "A memorable moment that makes sense without the full episode"] },
+      { heading: "2. Give every clip enough context", paragraphs: ["Podcast conversations often rely on what was said earlier. A short clip should not leave viewers guessing who or what the speaker is referring to. Include the necessary setup, remove unrelated detours and preserve the meaning of the original conversation.", "If a section needs a long explanation before it makes sense, it may be better as a longer clip or a different selection. Never edit a sentence in a way that changes the speaker's intended meaning."] },
+      { heading: "3. Build an opening around the actual point", paragraphs: ["The opening should quickly communicate the subject of the clip. It might use the speaker's strongest sentence, a concise question or a short on-screen title. Choose an opening that the rest of the clip genuinely answers.", "Avoid sensational hooks that promise something the conversation does not deliver. A clear, specific opening is more useful than a dramatic line that feels disconnected from the discussion."] },
+      { heading: "4. Edit for a natural, watchable rhythm", paragraphs: ["Tighten long pauses, repeated phrases and side conversations that do not help the selected idea. Keep the speaker's natural delivery where it adds personality or emphasis. Constant jump cuts and zooms can distract from a thoughtful conversation.", "Use camera changes, punch-ins and cutaways when they help maintain visual interest or clarify who is speaking. If the original recording has multiple camera angles, choose them to support the exchange rather than switching randomly."] },
+      { heading: "5. Make captions and framing work on a phone", paragraphs: ["Captions help viewers follow dialogue when the sound is low or switched off. Check transcription accuracy, punctuation and line breaks, then use a readable type size and consistent styling. Highlight only key words so the screen does not become crowded.", "For vertical exports, reframe the speakers carefully. In a two-person conversation, make sure the active speaker remains visible and that captions, faces and important details are not hidden by platform interface elements."] },
+      { heading: "6. Treat audio and supporting visuals carefully", paragraphs: ["Speech is the main asset in most podcast clips. Balance the speakers so one voice is not noticeably quieter, reduce distracting background noise where possible and keep music beneath the dialogue. Listen to the final export with headphones.", "Relevant B-roll, screenshots or simple motion graphics can help explain a point, but they should not turn a conversation into unrelated stock footage. Use visuals that add context and respect usage rights."] },
+      { heading: "7. Plan a batch of clips from each episode", paragraphs: ["A repeatable workflow makes it easier to publish consistently. Keep a selection sheet with timestamps, working titles, the main takeaway and any notes about context or sensitive sections. Group clips by topic so the publishing calendar feels coherent.", "There is no fixed number of clips that every episode should produce. The right amount depends on the length of the conversation, how many complete moments it contains and how frequently the audience wants to hear from the show."], bullets: ["Review the full episode and mark promising timestamps", "Select moments that can stand alone", "Write a short brief for each clip", "Edit and caption the clips in a consistent style", "Review names, facts, context and audio before export", "Save clean masters and organise files by episode"] },
+      { heading: "8. Review the clip before publishing", paragraphs: ["Watch each export from beginning to end on a phone-sized screen. Check that the opening matches the conversation, captions are accurate, the speakers are framed properly and the ending does not cut off an important thought.", "Prepare a suitable cover or title, write a platform-appropriate caption and confirm the final aspect ratio and export settings. Keep the original episode link or title available when you want to direct interested viewers to the full conversation."] },
+      { heading: "Should you repurpose a podcast in-house or work with an editor?", paragraphs: ["Editing in-house can work well when you have time, a clear style guide and someone who can review the full recordings. Outsourcing may help when episode reviews, clip selection, captions and exports are taking time away from recording or running the show.", "Before choosing an editing partner, agree on how footage will be shared, who selects timestamps, how many clips are expected, what revisions include and how finished files will be delivered. A small, clearly scoped first project can help both sides establish the workflow."] }
+    ],
+    conclusion: "Good podcast repurposing protects the meaning of the original conversation while making its strongest ideas easier to discover in short-form feeds. If you want help turning full episodes into polished vertical clips, explore The Reel Bazar's podcast-to-shorts editing service.",
+    relatedLinks: [
+      { label: "Podcast-to-shorts editing", to: "/services/podcast-to-shorts-editing" },
+      { label: "Short-form video editing", to: "/services/short-form-video-editing" },
+      { label: "YouTube video editing", to: "/services/youtube-video-editing" }
+    ],
+    serviceLink: { label: "Explore podcast-to-shorts editing", to: "/services/podcast-to-shorts-editing" }
+  }
+
 ]; 
 
 export default blogPosts;
