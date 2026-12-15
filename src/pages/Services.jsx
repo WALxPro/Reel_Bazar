@@ -34,6 +34,11 @@ const Services = () => {
               <Link to="/services/video-editing">Explore video editing ↗</Link>
             </article>
             <article>
+              <h2 className="rb-service-overview-title">Podcast-to-Shorts editing</h2>
+              <p>Turn full podcast episodes and interviews into short vertical clips for Reels, TikTok and YouTube Shorts.</p>
+              <Link to="/services/podcast-to-shorts-editing">Explore podcast editing ↗</Link>
+            </article>
+            <article>
               <h2 className="rb-service-overview-title">Social media management</h2>
               <p>Content planning, creative production, publishing and engagement support for your social channels.</p>
               <Link to="/services/social-media-management">Explore social media support ↗</Link>
