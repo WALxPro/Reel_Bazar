@@ -55,12 +55,13 @@ const servicePages = {
       },
       {
         title: "A manageable process for regular uploads",
-        body: "Send your footage with a brief and any examples that show the style you want. We confirm the scope and delivery schedule, share a first cut for review and apply the agreed feedback before handing over the final file.",
-        points: ["Clear project brief and reference review", "Agreed delivery schedule before editing", "Feedback and revision rounds", "Consistent style across recurring videos"]
+        body: "You do not need to prepare a cut-by-cut edit. Share the source footage, a short brief and any style references; we review the material, agree on the scope and schedule, then send a first cut for your feedback before preparing the final export.",
+        points: ["Source footage, a short brief and optional reference videos", "Our team reviews the material and shapes the edit", "First-cut review with clear feedback and revision rounds", "Final export in the agreed format and schedule"]
       }
     ],
     faqs: [
       ["What kind of YouTube videos can you edit?", "We can edit talking-head videos, tutorials, interviews, educational content, commentary, explainers and other creator or business videos."],
+      ["Do I need to provide timestamps or detailed editing instructions?", "No. Share the footage, a short brief and any examples of the style you like. We can review the material and shape the edit; timestamps and detailed cut notes are optional."],
       ["Can you edit videos on a recurring schedule?", "Yes. We can discuss a recurring workflow for weekly or monthly uploads and agree on scope, footage handover and delivery dates."],
       ["Do you add B-roll, graphics and sound design?", "Yes, where they support the subject and agreed creative direction. We can include B-roll, titles, motion graphics, audio cleanup and colour correction in the project scope."]
     ]
@@ -86,12 +87,13 @@ const servicePages = {
       },
       {
         title: "One-off edits or a repeatable content flow",
-        body: "You can send individual clips or a batch of footage. If you are repurposing a podcast, interview or YouTube video, share the source and any preferred moments; we can identify suitable sections and edit them into standalone short clips.",
-        points: ["Single-video and batch editing", "Repurposing long-form footage into clips", "Style references and brand consistency", "Agreed review and revision process"]
+        body: "Send individual clips or a longer source video with a short brief and any style references. If you want clips selected from a podcast, interview or YouTube upload, our team can review the source and identify suitable moments; you do not have to cut the footage down first.",
+        points: ["Single-video projects or batches of clips", "Team-led review of longer source footage when needed", "Consistent captions, pacing and visual references", "First-cut review, agreed revisions and final vertical exports"]
       }
     ],
     faqs: [
       ["Which platforms do you edit short videos for?", "We prepare vertical videos for Instagram Reels, TikTok and YouTube Shorts, with exports suited to the agreed platform requirements."],
+      ["Do I need to select timestamps or make clips before sending footage?", "No. You can share the full source video and a little context. We can review it, identify suitable moments and edit the selected clips; preferred timestamps are welcome but optional."],
       ["Can you find clips in my existing YouTube video or podcast?", "Yes. Share the source video and any context or topics to prioritise. We can review it for suitable moments and edit selected clips into short-form content."],
       ["Can you match the style of my existing videos?", "Yes. Send a few examples and any brand guidelines. We use them to guide caption style, pacing, transitions, graphics and sound."]
     ]
@@ -117,8 +119,8 @@ const servicePages = {
       },
       {
         title: "Build a repeatable workflow for every episode",
-        body: "For regular shows, a consistent process makes it easier to publish between full episodes. We can agree on clip quantities, visual references, delivery batches and review steps so your team knows what to expect after each recording.",
-        points: ["One-off episode repurposing or recurring batches", "Consistent captions and visual treatment", "Agreed delivery schedule and revision process", "Ready-to-review video files for your publishing workflow"]
+        body: "Send the full recording, a short note about the show and any style references. We review the episode, select moments that work as standalone clips and share the first edits for feedback. For recurring shows, we can agree on clip quantities, delivery batches and a review routine after each recording.",
+        points: ["No need to prepare timestamps before sending an episode", "Clip selection based on complete, self-contained moments", "First-cut review with agreed feedback and revisions", "Final vertical files delivered in the agreed batches"]
       }
     ],
     faqs: [
