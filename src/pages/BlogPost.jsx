@@ -85,6 +85,18 @@ export default function BlogPost() {
                 </section>
               ))}
             </div>
+            {post.relatedLinks?.length > 0 && (
+              <aside className="mt-12 rounded-2xl border border-white/10 p-6" aria-label="Related services">
+                <h2 className="text-xl font-semibold">Related services</h2>
+                <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-3">
+                  {post.relatedLinks.map((item) => (
+                    <li key={item.to}>
+                      <Link className="font-semibold text-yellow-300 hover:underline" to={item.to}>{item.label} ↗</Link>
+                    </li>
+                  ))}
+                </ul>
+              </aside>
+            )}
             <div className="mt-12 border-t border-white/10 pt-8">
               <p className="leading-8 text-white/80">{post.conclusion}</p>
               <div className="mt-7 flex flex-wrap gap-3">
