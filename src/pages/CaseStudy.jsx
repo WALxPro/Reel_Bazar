@@ -1,5 +1,6 @@
 import PageHero from '../components/PageHero'
 import Work from '../components/Work'
+import EditingApproach from '../components/EditingApproach'
 import PageMetadata from '../components/PageMetadata'
 
 const CaseStudy = () => {
@@ -7,7 +8,7 @@ const CaseStudy = () => {
     <>
       <PageMetadata
         title="Video Editing Portfolio | The Reel Bazar"
-        description="Watch selected video editing samples from The Reel Bazar, including short-form social videos, YouTube edits and animated explainers. See the creative approach behind each project."
+        description="Explore video editing samples from The Reel Bazar, including short-form social videos, YouTube edits and animated explainers. Learn how we approach pacing, storytelling, captions and sound design."
       />
       <PageHero
         eyebrow="Selected portfolio"
@@ -17,6 +18,7 @@ const CaseStudy = () => {
         video="/case.mp4"
       />
       <Work />
+      <EditingApproach />
     </>
   )
 }
