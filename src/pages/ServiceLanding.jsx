@@ -194,6 +194,39 @@ const servicePages = {
   }
 };
 
+const relatedContent = {
+  "video-editing": {
+    heading: "Explore our editing guides",
+    guides: [["How to choose a video editing service", "/blog/how-to-choose-a-video-editing-service"], ["Short-form vs long-form video editing", "/blog/short-form-vs-long-form-video-editing"]],
+    services: [["YouTube video editing", "/services/youtube-video-editing"], ["Short-form video editing", "/services/short-form-video-editing"], ["Podcast-to-Shorts editing", "/services/podcast-to-shorts-editing"]]
+  },
+  "youtube-video-editing": {
+    heading: "More on planning your video content",
+    guides: [["YouTube video editing checklist", "/blog/youtube-video-editing-checklist"], ["How to choose a video editing service", "/blog/how-to-choose-a-video-editing-service"]],
+    services: [["General video editing", "/services/video-editing"], ["Short-form video editing", "/services/short-form-video-editing"]]
+  },
+  "short-form-video-editing": {
+    heading: "More on short-form content",
+    guides: [["Short-form video editing checklist", "/blog/short-form-video-editing-checklist"], ["Short-form vs long-form video editing", "/blog/short-form-vs-long-form-video-editing"], ["How to turn a podcast into short-form videos", "/blog/how-to-turn-a-podcast-into-short-form-videos"]],
+    services: [["Podcast-to-Shorts editing", "/services/podcast-to-shorts-editing"], ["YouTube video editing", "/services/youtube-video-editing"]]
+  },
+  "podcast-to-shorts-editing": {
+    heading: "Make more of every recording",
+    guides: [["How to turn a podcast into short-form videos", "/blog/how-to-turn-a-podcast-into-short-form-videos"], ["Short-form video editing checklist", "/blog/short-form-video-editing-checklist"]],
+    services: [["Short-form video editing", "/services/short-form-video-editing"], ["YouTube video editing", "/services/youtube-video-editing"]]
+  },
+  "social-media-management": {
+    heading: "Related social media guidance",
+    guides: [["What social media management includes", "/blog/what-social-media-management-includes"]],
+    services: [["Short-form video editing", "/services/short-form-video-editing"], ["Video editing", "/services/video-editing"]]
+  },
+  "website-design-development": {
+    heading: "Plan a clearer business website",
+    guides: [["Small business website planning checklist", "/blog/small-business-website-planning-checklist"]],
+    services: [["Social media management", "/services/social-media-management"]]
+  }
+};
+
 export default function ServiceLanding() {
   const { slug } = useParams();
   const page = servicePages[slug];
@@ -293,6 +326,34 @@ export default function ServiceLanding() {
               <h2>What should social media management <em>include?</em></h2>
               <p className="rb-subtitle mt-3">Understand the planning, content, publishing, engagement and reporting that may be part of a small-business social media package.</p>
               <Link className="rb-button rb-outline mt-6" to="/blog/what-social-media-management-includes">Read the guide ↗</Link>
+            </div>
+          </div>
+        </section>
+      )}
+      {relatedContent[slug] && (
+        <section className="rb-section" aria-label="Related guides and services">
+          <div className="rb-wrap">
+            <div className="max-w-4xl border-t border-white/10 pt-8">
+              <p className="rb-eyebrow">Keep exploring</p>
+              <h2>{relatedContent[slug].heading}</h2>
+              <div className="mt-5 grid grid-cols-1 gap-8 md:grid-cols-2">
+                <div>
+                  <h3 className="font-semibold">Helpful guides</h3>
+                  <ul className="mt-3 space-y-3">
+                    {relatedContent[slug].guides.map(([label, to]) => (
+                      <li key={to}><Link className="text-yellow-300 hover:underline" to={to}>{label} ↗</Link></li>
+                    ))}
+                  </ul>
+                </div>
+                <div>
+                  <h3 className="font-semibold">Related services</h3>
+                  <ul className="mt-3 space-y-3">
+                    {relatedContent[slug].services.map(([label, to]) => (
+                      <li key={to}><Link className="text-yellow-300 hover:underline" to={to}>{label} ↗</Link></li>
+                    ))}
+                  </ul>
+                </div>
+              </div>
             </div>
           </div>
         </section>
