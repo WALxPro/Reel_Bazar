@@ -2,7 +2,7 @@ import { Link, useParams } from "react-router-dom";
 import PageHero from "../components/PageHero";
 import PageMetadata from "../components/PageMetadata";
 
-const servicePages = {
+export const servicePages = {
   "video-editing": {
     eyebrow: "Video editing",
     title: "Video editing",
