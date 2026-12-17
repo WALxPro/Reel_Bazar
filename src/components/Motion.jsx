@@ -6,10 +6,14 @@ const reduceMotion = () =>
 
 export function Reveal({ children, className = "", delay = 0, variant = "section" }) {
   const ref = useRef(null);
-  const [visible, setVisible] = useState(reduceMotion);
+  const [visible, setVisible] = useState(false);
 
   useEffect(() => {
-    if (reduceMotion() || !ref.current) return;
+    if (reduceMotion()) {
+      setVisible(true);
+      return;
+    }
+    if (!ref.current) return;
     if (!("IntersectionObserver" in window)) {
       setVisible(true);
       return;
