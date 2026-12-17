@@ -1,4 +1,3 @@
-
 import React from "react";
 import { FaWhatsapp } from "react-icons/fa";
 import { MdEmail } from "react-icons/md";
@@ -12,7 +11,10 @@ export default function FloatingContactButtons() {
   const whatsappUrl =
     `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 
-  const emailUrl = "mailto:contact@thereelbazar.com";
+  // Open a ready-to-compose Gmail message instead of relying on the
+  // visitor having a desktop mail app configured for mailto: links.
+  const emailUrl =
+    "https://mail.google.com/mail/?view=cm&fs=1&to=contact%40thereelbazar.com";
 
   return (
     <div
@@ -32,7 +34,10 @@ export default function FloatingContactButtons() {
       {/* EMAIL BUTTON */}
       <a
         href={emailUrl}
-        aria-label="Send us an email"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Compose an email to The Reel Bazar in Gmail"
+        title="Email The Reel Bazar"
         className="
           whatsapp-bounce
           flex
