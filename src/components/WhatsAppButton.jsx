@@ -11,10 +11,20 @@ export default function FloatingContactButtons() {
   const whatsappUrl =
     `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
 
-  // Open a ready-to-compose Gmail message instead of relying on the
-  // visitor having a desktop mail app configured for mailto: links.
+  // Desktop visitors get Gmail's compose window in the browser.
   const emailUrl =
     "https://mail.google.com/mail/?view=cm&fs=1&to=contact%40thereelbazar.com";
+
+  const handleEmailClick = (event) => {
+    // On phones, let the operating system open its preferred email app.
+    // Gmail will open when it is installed and set as the default handler.
+    const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+
+    if (isMobile) {
+      event.preventDefault();
+      window.location.href = "mailto:contact@thereelbazar.com";
+    }
+  };
 
   return (
     <div
@@ -34,9 +44,10 @@ export default function FloatingContactButtons() {
       {/* EMAIL BUTTON */}
       <a
         href={emailUrl}
+        onClick={handleEmailClick}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Compose an email to The Reel Bazar in Gmail"
+        aria-label="Email The Reel Bazar"
         title="Email The Reel Bazar"
         className="
           whatsapp-bounce
