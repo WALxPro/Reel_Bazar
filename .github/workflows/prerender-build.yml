@@ -23,16 +23,16 @@ jobs:
           import path from 'node:path';
           const sitemap = fs.readFileSync('public/sitemap.xml', 'utf8');
           const routes = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => new URL(m[1]).pathname);
-          if (routes.length !== 35) throw new Error(\`Expected 35 routes, got \${routes.length}\`);
+          if (routes.length !== 35) throw new Error(`Expected 35 routes, got ${routes.length}`);
           for (const route of routes) {
             const file = path.join('dist', route === '/' ? '' : route.replace(/^\//, ''), 'index.html');
-            if (!fs.existsSync(file)) throw new Error(\`Missing prerendered file: \${file}\`);
+            if (!fs.existsSync(file)) throw new Error(`Missing prerendered file: ${file}`);
             const html = fs.readFileSync(file, 'utf8');
             const title = html.match(/<title>(.*?)<\/title>/i)?.[1];
             const canonical = html.match(/<link rel="canonical" href="([^"]+)"/i)?.[1];
-            if (!title || !canonical) throw new Error(\`Missing title/canonical: \${route}\`);
-            if (canonical !== \`https://www.thereelbazar.com\${route}\`) throw new Error(\`Wrong canonical for \${route}: \${canonical}\`);
-            if (!html.includes('<div id="root"><')) throw new Error(\`No server-rendered page content: \${route}\`);
+            if (!title || !canonical) throw new Error(`Missing title/canonical: ${route}`);
+            if (canonical !== `https://www.thereelbazar.com${route}`) throw new Error(`Wrong canonical for ${route}: ${canonical}`);
+            if (!html.includes('<div id="root"><')) throw new Error(`No server-rendered page content: ${route}`);
           }
-          console.log(\`Validated \${routes.length} prerendered pages.\`);
+          console.log(`Validated ${routes.length} prerendered pages.`);
           NODE
