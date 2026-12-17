@@ -1,0 +1,41 @@
+name: Prerender build validation
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - name: Verify route HTML and unique metadata
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          import path from 'node:path';
+          const sitemap = fs.readFileSync('public/sitemap.xml', 'utf8');
+          const routes = [...sitemap.matchAll(/<loc>https:\/\/www\\.thereelbazar\\.com(\/[^<]*)?<\/loc>/g)].map(m => m[1] || '/');
+          if (routes.length !== 35) throw new Error(`Expected 35 routes, got ${routes.length}`);
+          const titles = new Set();
+          for (const route of routes) {
+            const file = path.join('dist', route === '/' ? '' : route.replace(/^\\//, ''), 'index.html');
+            if (!fs.existsSync(file)) throw new Error(`Missing prerendered file: ${file}`);
+            const html = fs.readFileSync(file, 'utf8');
+            const title = html.match(/<title>(.*?)<\\/title>/i)?.[1];
+            const canonical = html.match(/<link rel="canonical" href="([^"]+)"/i)?.[1];
+            if (!title || !canonical) throw new Error(`Missing title/canonical: ${route}`);
+            if (titles.has(title)) throw new Error(`Duplicate page title: ${title}`);
+            titles.add(title);
+            if (canonical !== `https://www.thereelbazar.com${route === '/' ? '/' : route}`) throw new Error(`Wrong canonical for ${route}: ${canonical}`);
+            if (!html.includes('<div id="root"><')) throw new Error(`No server-rendered page content: ${route}`);
+          }
+          console.log(`Validated ${routes.length} prerendered pages.`);
+          NODE
