@@ -1,7 +1,14 @@
-import { useEffect } from "react";
+import { useContext, useEffect } from "react";
+import MetadataContext from "../context/MetadataContext";
 
 export default function PageMetadata({ title, description, structuredData }) {
+  const metadataContext = useContext(MetadataContext);
   const structuredDataJson = structuredData ? JSON.stringify(structuredData) : "";
+
+  // During static rendering, collect page metadata for the HTML document head.
+  if (metadataContext) {
+    metadataContext.current = { title, description, structuredData };
+  }
 
   useEffect(() => {
     document.title = title;
