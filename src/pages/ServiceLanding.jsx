@@ -275,6 +275,17 @@ export default function ServiceLanding() {
                 { "@type": "ListItem", "position": 2, "name": "Services", "item": "https://www.thereelbazar.com/services" },
                 { "@type": "ListItem", "position": 3, "name": page.title, "item": `https://www.thereelbazar.com/services/${slug}` }
               ]
+            },
+            {
+              "@type": "FAQPage",
+              "mainEntity": page.faqs.map(([question, answer]) => ({
+                "@type": "Question",
+                name: question,
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: answer
+                }
+              }))
             }
           ]
         }}
